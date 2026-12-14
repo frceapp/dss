@@ -1,0 +1,1002 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T05:44:00Z",
+  "title": "Design System: SPK TOPSIS · Kanvas Klinis Hangat",
+  "extensions": {
+    "colorMeta": {
+      "clinical-teal": {
+        "role": "primary",
+        "displayName": "Clinical Teal",
+        "canonical": "#0F5C5E",
+        "tonalRamp": [
+          "oklch(15% 0.024 197.6)",
+          "oklch(26% 0.051 197.6)",
+          "oklch(38% 0.06 197.6)",
+          "oklch(50% 0.069 197.6)",
+          "oklch(62% 0.069 197.6)",
+          "oklch(74% 0.059 197.6)",
+          "oklch(86% 0.046 197.6)",
+          "oklch(95% 0.024 197.6)"
+        ]
+      },
+      "clinical-teal-hover": {
+        "role": "primary",
+        "displayName": "Clinical Teal Hover",
+        "canonical": "#0B4749",
+        "tonalRamp": [
+          "oklch(15% 0.02 198.4)",
+          "oklch(26% 0.042 198.4)",
+          "oklch(38% 0.05 198.4)",
+          "oklch(50% 0.057 198.4)",
+          "oklch(62% 0.057 198.4)",
+          "oklch(74% 0.049 198.4)",
+          "oklch(86% 0.038 198.4)",
+          "oklch(95% 0.02 198.4)"
+        ]
+      },
+      "clinical-teal-tint": {
+        "role": "primary",
+        "displayName": "Clinical Teal Tint",
+        "canonical": "#EAF4F3",
+        "tonalRamp": [
+          "oklch(15% 0.004 189.8)",
+          "oklch(26% 0.008 189.8)",
+          "oklch(38% 0.009 189.8)",
+          "oklch(50% 0.011 189.8)",
+          "oklch(62% 0.011 189.8)",
+          "oklch(74% 0.009 189.8)",
+          "oklch(86% 0.007 189.8)",
+          "oklch(95% 0.004 189.8)"
+        ]
+      },
+      "clinical-teal-border": {
+        "role": "primary",
+        "displayName": "Clinical Teal Border",
+        "canonical": "#B7D8D5",
+        "tonalRamp": [
+          "oklch(15% 0.012 189.8)",
+          "oklch(26% 0.026 189.8)",
+          "oklch(38% 0.031 189.8)",
+          "oklch(50% 0.035 189.8)",
+          "oklch(62% 0.035 189.8)",
+          "oklch(74% 0.03 189.8)",
+          "oklch(86% 0.024 189.8)",
+          "oklch(95% 0.012 189.8)"
+        ]
+      },
+      "teal-focus-halo": {
+        "role": "primary",
+        "displayName": "Teal Focus Halo",
+        "canonical": "rgba(15, 92, 94, 0.14)",
+        "tonalRamp": [
+          "oklch(15% 0.024 197.6)",
+          "oklch(26% 0.051 197.6)",
+          "oklch(38% 0.06 197.6)",
+          "oklch(50% 0.069 197.6)",
+          "oklch(62% 0.069 197.6)",
+          "oklch(74% 0.059 197.6)",
+          "oklch(86% 0.046 197.6)",
+          "oklch(95% 0.024 197.6)"
+        ]
+      },
+      "warm-copper": {
+        "role": "secondary",
+        "displayName": "Warm Copper",
+        "canonical": "#B85D19",
+        "tonalRamp": [
+          "oklch(15% 0.049 51.3)",
+          "oklch(26% 0.103 51.3)",
+          "oklch(38% 0.121 51.3)",
+          "oklch(50% 0.139 51.3)",
+          "oklch(62% 0.139 51.3)",
+          "oklch(74% 0.12 51.3)",
+          "oklch(86% 0.093 51.3)",
+          "oklch(95% 0.049 51.3)"
+        ]
+      },
+      "copper-ink": {
+        "role": "secondary",
+        "displayName": "Copper Ink",
+        "canonical": "#8E410B",
+        "tonalRamp": [
+          "oklch(15% 0.042 48.7)",
+          "oklch(26% 0.089 48.7)",
+          "oklch(38% 0.105 48.7)",
+          "oklch(50% 0.12 48.7)",
+          "oklch(62% 0.12 48.7)",
+          "oklch(74% 0.103 48.7)",
+          "oklch(86% 0.081 48.7)",
+          "oklch(95% 0.042 48.7)"
+        ]
+      },
+      "copper-tint": {
+        "role": "secondary",
+        "displayName": "Copper Tint",
+        "canonical": "#FDF3E7",
+        "tonalRamp": [
+          "oklch(15% 0.007 72.6)",
+          "oklch(26% 0.014 72.6)",
+          "oklch(38% 0.017 72.6)",
+          "oklch(50% 0.019 72.6)",
+          "oklch(62% 0.019 72.6)",
+          "oklch(74% 0.017 72.6)",
+          "oklch(86% 0.013 72.6)",
+          "oklch(95% 0.007 72.6)"
+        ]
+      },
+      "copper-border": {
+        "role": "secondary",
+        "displayName": "Copper Border",
+        "canonical": "#EEC9A4",
+        "tonalRamp": [
+          "oklch(15% 0.023 66.8)",
+          "oklch(26% 0.048 66.8)",
+          "oklch(38% 0.056 66.8)",
+          "oklch(50% 0.065 66.8)",
+          "oklch(62% 0.065 66.8)",
+          "oklch(74% 0.056 66.8)",
+          "oklch(86% 0.043 66.8)",
+          "oklch(95% 0.023 66.8)"
+        ]
+      },
+      "calibration-emerald": {
+        "role": "tertiary",
+        "displayName": "Calibration Emerald",
+        "canonical": "#157347",
+        "tonalRamp": [
+          "oklch(15% 0.038 157.0)",
+          "oklch(26% 0.081 157.0)",
+          "oklch(38% 0.095 157.0)",
+          "oklch(50% 0.109 157.0)",
+          "oklch(62% 0.109 157.0)",
+          "oklch(74% 0.094 157.0)",
+          "oklch(86% 0.073 157.0)",
+          "oklch(95% 0.038 157.0)"
+        ]
+      },
+      "emerald-ink": {
+        "role": "tertiary",
+        "displayName": "Emerald Ink",
+        "canonical": "#0F5735",
+        "tonalRamp": [
+          "oklch(15% 0.031 157.1)",
+          "oklch(26% 0.066 157.1)",
+          "oklch(38% 0.077 157.1)",
+          "oklch(50% 0.089 157.1)",
+          "oklch(62% 0.089 157.1)",
+          "oklch(74% 0.077 157.1)",
+          "oklch(86% 0.06 157.1)",
+          "oklch(95% 0.031 157.1)"
+        ]
+      },
+      "emerald-tint": {
+        "role": "tertiary",
+        "displayName": "Emerald Tint",
+        "canonical": "#EAF6EF",
+        "tonalRamp": [
+          "oklch(15% 0.005 160.6)",
+          "oklch(26% 0.012 160.6)",
+          "oklch(38% 0.014 160.6)",
+          "oklch(50% 0.016 160.6)",
+          "oklch(62% 0.016 160.6)",
+          "oklch(74% 0.013 160.6)",
+          "oklch(86% 0.011 160.6)",
+          "oklch(95% 0.005 160.6)"
+        ]
+      },
+      "emerald-border": {
+        "role": "tertiary",
+        "displayName": "Emerald Border",
+        "canonical": "#B2DEC6",
+        "tonalRamp": [
+          "oklch(15% 0.02 161.1)",
+          "oklch(26% 0.042 161.1)",
+          "oklch(38% 0.049 161.1)",
+          "oklch(50% 0.057 161.1)",
+          "oklch(62% 0.057 161.1)",
+          "oklch(74% 0.049 161.1)",
+          "oklch(86% 0.038 161.1)",
+          "oklch(95% 0.02 161.1)"
+        ]
+      },
+      "winner-row-tint": {
+        "role": "tertiary",
+        "displayName": "Winner Row Tint",
+        "canonical": "#F4FBF6",
+        "tonalRamp": [
+          "oklch(15% 0.003 155.1)",
+          "oklch(26% 0.007 155.1)",
+          "oklch(38% 0.009 155.1)",
+          "oklch(50% 0.01 155.1)",
+          "oklch(62% 0.01 155.1)",
+          "oklch(74% 0.008 155.1)",
+          "oklch(86% 0.007 155.1)",
+          "oklch(95% 0.003 155.1)"
+        ]
+      },
+      "winner-row-hover": {
+        "role": "tertiary",
+        "displayName": "Winner Row Hover",
+        "canonical": "#EBF7EF",
+        "tonalRamp": [
+          "oklch(15% 0.006 156.9)",
+          "oklch(26% 0.012 156.9)",
+          "oklch(38% 0.014 156.9)",
+          "oklch(50% 0.016 156.9)",
+          "oklch(62% 0.016 156.9)",
+          "oklch(74% 0.014 156.9)",
+          "oklch(86% 0.011 156.9)",
+          "oklch(95% 0.006 156.9)"
+        ]
+      },
+      "crimson-danger": {
+        "role": "tertiary",
+        "displayName": "Crimson Danger",
+        "canonical": "#B91C1C",
+        "tonalRamp": [
+          "oklch(15% 0.067 27.5)",
+          "oklch(26% 0.141 27.5)",
+          "oklch(38% 0.166 27.5)",
+          "oklch(50% 0.19 27.5)",
+          "oklch(62% 0.19 27.5)",
+          "oklch(74% 0.164 27.5)",
+          "oklch(86% 0.128 27.5)",
+          "oklch(95% 0.067 27.5)"
+        ]
+      },
+      "danger-tint": {
+        "role": "tertiary",
+        "displayName": "Danger Tint",
+        "canonical": "#FEF2F2",
+        "tonalRamp": [
+          "oklch(15% 0.005 17.4)",
+          "oklch(26% 0.01 17.4)",
+          "oklch(38% 0.011 17.4)",
+          "oklch(50% 0.013 17.4)",
+          "oklch(62% 0.013 17.4)",
+          "oklch(74% 0.011 17.4)",
+          "oklch(86% 0.009 17.4)",
+          "oklch(95% 0.005 17.4)"
+        ]
+      },
+      "danger-border": {
+        "role": "tertiary",
+        "displayName": "Danger Border",
+        "canonical": "#FECACA",
+        "tonalRamp": [
+          "oklch(15% 0.021 18.3)",
+          "oklch(26% 0.044 18.3)",
+          "oklch(38% 0.052 18.3)",
+          "oklch(50% 0.059 18.3)",
+          "oklch(62% 0.059 18.3)",
+          "oklch(74% 0.051 18.3)",
+          "oklch(86% 0.04 18.3)",
+          "oklch(95% 0.021 18.3)"
+        ]
+      },
+      "warm-cream-canvas": {
+        "role": "neutral",
+        "displayName": "Warm Cream Canvas",
+        "canonical": "#FAF8F3",
+        "tonalRamp": [
+          "oklch(15% 0.002 88.6)",
+          "oklch(26% 0.005 88.6)",
+          "oklch(38% 0.006 88.6)",
+          "oklch(50% 0.007 88.6)",
+          "oklch(62% 0.007 88.6)",
+          "oklch(74% 0.006 88.6)",
+          "oklch(86% 0.005 88.6)",
+          "oklch(95% 0.002 88.6)"
+        ]
+      },
+      "plate-white": {
+        "role": "neutral",
+        "displayName": "Plate White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(86% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "warm-cream-subtle": {
+        "role": "neutral",
+        "displayName": "Warm Cream Subtle",
+        "canonical": "#F5F2EA",
+        "tonalRamp": [
+          "oklch(15% 0.004 89.7)",
+          "oklch(26% 0.008 89.7)",
+          "oklch(38% 0.01 89.7)",
+          "oklch(50% 0.011 89.7)",
+          "oklch(62% 0.011 89.7)",
+          "oklch(74% 0.01 89.7)",
+          "oklch(86% 0.007 89.7)",
+          "oklch(95% 0.004 89.7)"
+        ]
+      },
+      "table-row-hover": {
+        "role": "neutral",
+        "displayName": "Table Row Hover",
+        "canonical": "#FCFBF8",
+        "tonalRamp": [
+          "oklch(15% 0.001 91.4)",
+          "oklch(26% 0.003 91.4)",
+          "oklch(38% 0.004 91.4)",
+          "oklch(50% 0.004 91.4)",
+          "oklch(62% 0.004 91.4)",
+          "oklch(74% 0.004 91.4)",
+          "oklch(86% 0.003 91.4)",
+          "oklch(95% 0.001 91.4)"
+        ]
+      },
+      "gauge-track-neutral": {
+        "role": "neutral",
+        "displayName": "Gauge Track Neutral",
+        "canonical": "#E5E0D4",
+        "tonalRamp": [
+          "oklch(15% 0.006 88.0)",
+          "oklch(26% 0.013 88.0)",
+          "oklch(38% 0.015 88.0)",
+          "oklch(50% 0.017 88.0)",
+          "oklch(62% 0.017 88.0)",
+          "oklch(74% 0.015 88.0)",
+          "oklch(86% 0.011 88.0)",
+          "oklch(95% 0.006 88.0)"
+        ]
+      },
+      "hairline-border": {
+        "role": "neutral",
+        "displayName": "Hairline Border",
+        "canonical": "#E4E0D5",
+        "tonalRamp": [
+          "oklch(15% 0.005 90.2)",
+          "oklch(26% 0.011 90.2)",
+          "oklch(38% 0.013 90.2)",
+          "oklch(50% 0.015 90.2)",
+          "oklch(62% 0.015 90.2)",
+          "oklch(74% 0.013 90.2)",
+          "oklch(86% 0.01 90.2)",
+          "oklch(95% 0.005 90.2)"
+        ]
+      },
+      "strong-border": {
+        "role": "neutral",
+        "displayName": "Strong Border",
+        "canonical": "#CEC7B8",
+        "tonalRamp": [
+          "oklch(15% 0.008 86.0)",
+          "oklch(26% 0.016 86.0)",
+          "oklch(38% 0.019 86.0)",
+          "oklch(50% 0.022 86.0)",
+          "oklch(62% 0.022 86.0)",
+          "oklch(74% 0.019 86.0)",
+          "oklch(86% 0.015 86.0)",
+          "oklch(95% 0.008 86.0)"
+        ]
+      },
+      "input-border-hover": {
+        "role": "neutral",
+        "displayName": "Input Border Hover",
+        "canonical": "#9D9586",
+        "tonalRamp": [
+          "oklch(15% 0.008 83.2)",
+          "oklch(26% 0.017 83.2)",
+          "oklch(38% 0.02 83.2)",
+          "oklch(50% 0.024 83.2)",
+          "oklch(62% 0.024 83.2)",
+          "oklch(74% 0.02 83.2)",
+          "oklch(86% 0.016 83.2)",
+          "oklch(95% 0.008 83.2)"
+        ]
+      },
+      "scrollbar-thumb": {
+        "role": "neutral",
+        "displayName": "Scrollbar Thumb",
+        "canonical": "#C9C3B4",
+        "tonalRamp": [
+          "oklch(15% 0.008 88.7)",
+          "oklch(26% 0.016 88.7)",
+          "oklch(38% 0.019 88.7)",
+          "oklch(50% 0.022 88.7)",
+          "oklch(62% 0.022 88.7)",
+          "oklch(74% 0.019 88.7)",
+          "oklch(86% 0.015 88.7)",
+          "oklch(95% 0.008 88.7)"
+        ]
+      },
+      "scrollbar-thumb-hover": {
+        "role": "neutral",
+        "displayName": "Scrollbar Thumb Hover",
+        "canonical": "#9E9685",
+        "tonalRamp": [
+          "oklch(15% 0.009 85.8)",
+          "oklch(26% 0.019 85.8)",
+          "oklch(38% 0.023 85.8)",
+          "oklch(50% 0.026 85.8)",
+          "oklch(62% 0.026 85.8)",
+          "oklch(74% 0.022 85.8)",
+          "oklch(86% 0.017 85.8)",
+          "oklch(95% 0.009 85.8)"
+        ]
+      },
+      "step-arrow-muted": {
+        "role": "neutral",
+        "displayName": "Step Arrow Muted",
+        "canonical": "#9CA3AF",
+        "tonalRamp": [
+          "oklch(15% 0.007 261.3)",
+          "oklch(26% 0.014 261.3)",
+          "oklch(38% 0.017 261.3)",
+          "oklch(50% 0.019 261.3)",
+          "oklch(62% 0.019 261.3)",
+          "oklch(74% 0.016 261.3)",
+          "oklch(86% 0.013 261.3)",
+          "oklch(95% 0.007 261.3)"
+        ]
+      },
+      "print-hairline": {
+        "role": "neutral",
+        "displayName": "Print Hairline",
+        "canonical": "#CBD5E1",
+        "tonalRamp": [
+          "oklch(15% 0.007 252.9)",
+          "oklch(26% 0.015 252.9)",
+          "oklch(38% 0.017 252.9)",
+          "oklch(50% 0.02 252.9)",
+          "oklch(62% 0.02 252.9)",
+          "oklch(74% 0.017 252.9)",
+          "oklch(86% 0.013 252.9)",
+          "oklch(95% 0.007 252.9)"
+        ]
+      },
+      "primary-ink": {
+        "role": "neutral",
+        "displayName": "Primary Ink",
+        "canonical": "#1A2228",
+        "tonalRamp": [
+          "oklch(15% 0.006 240.7)",
+          "oklch(26% 0.012 240.7)",
+          "oklch(38% 0.014 240.7)",
+          "oklch(50% 0.016 240.7)",
+          "oklch(62% 0.016 240.7)",
+          "oklch(74% 0.014 240.7)",
+          "oklch(86% 0.011 240.7)",
+          "oklch(95% 0.006 240.7)"
+        ]
+      },
+      "body-ink": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "#3E4C50",
+        "tonalRamp": [
+          "oklch(15% 0.007 216.9)",
+          "oklch(26% 0.014 216.9)",
+          "oklch(38% 0.017 216.9)",
+          "oklch(50% 0.019 216.9)",
+          "oklch(62% 0.019 216.9)",
+          "oklch(74% 0.016 216.9)",
+          "oklch(86% 0.013 216.9)",
+          "oklch(95% 0.007 216.9)"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#5C6B70",
+        "tonalRamp": [
+          "oklch(15% 0.007 219.9)",
+          "oklch(26% 0.015 219.9)",
+          "oklch(38% 0.017 219.9)",
+          "oklch(50% 0.02 219.9)",
+          "oklch(62% 0.02 219.9)",
+          "oklch(74% 0.017 219.9)",
+          "oklch(86% 0.013 219.9)",
+          "oklch(95% 0.007 219.9)"
+        ]
+      },
+      "rail-clinical-teal": {
+        "role": "neutral",
+        "displayName": "Rail Clinical Teal",
+        "canonical": "#0F3D3E",
+        "tonalRamp": [
+          "oklch(15% 0.017 197.2)",
+          "oklch(26% 0.036 197.2)",
+          "oklch(38% 0.042 197.2)",
+          "oklch(50% 0.048 197.2)",
+          "oklch(62% 0.048 197.2)",
+          "oklch(74% 0.042 197.2)",
+          "oklch(86% 0.032 197.2)",
+          "oklch(95% 0.017 197.2)"
+        ]
+      },
+      "rail-deep-teal": {
+        "role": "neutral",
+        "displayName": "Rail Deep Teal",
+        "canonical": "#0A2D2E",
+        "tonalRamp": [
+          "oklch(15% 0.014 197.8)",
+          "oklch(26% 0.029 197.8)",
+          "oklch(38% 0.034 197.8)",
+          "oklch(50% 0.039 197.8)",
+          "oklch(62% 0.039 197.8)",
+          "oklch(74% 0.034 197.8)",
+          "oklch(86% 0.026 197.8)",
+          "oklch(95% 0.014 197.8)"
+        ]
+      },
+      "rail-active-teal": {
+        "role": "neutral",
+        "displayName": "Rail Active Teal",
+        "canonical": "#16595A",
+        "tonalRamp": [
+          "oklch(15% 0.022 196.5)",
+          "oklch(26% 0.048 196.5)",
+          "oklch(38% 0.056 196.5)",
+          "oklch(50% 0.064 196.5)",
+          "oklch(62% 0.064 196.5)",
+          "oklch(74% 0.055 196.5)",
+          "oklch(86% 0.043 196.5)",
+          "oklch(95% 0.022 196.5)"
+        ]
+      },
+      "rail-hover-teal": {
+        "role": "neutral",
+        "displayName": "Rail Hover Teal",
+        "canonical": "#144B4C",
+        "tonalRamp": [
+          "oklch(15% 0.019 196.8)",
+          "oklch(26% 0.041 196.8)",
+          "oklch(38% 0.048 196.8)",
+          "oklch(50% 0.056 196.8)",
+          "oklch(62% 0.056 196.8)",
+          "oklch(74% 0.048 196.8)",
+          "oklch(86% 0.037 196.8)",
+          "oklch(95% 0.019 196.8)"
+        ]
+      },
+      "rail-edge-border": {
+        "role": "neutral",
+        "displayName": "Rail Edge Border",
+        "canonical": "#0B2C2D",
+        "tonalRamp": [
+          "oklch(15% 0.013 198.0)",
+          "oklch(26% 0.028 198.0)",
+          "oklch(38% 0.033 198.0)",
+          "oklch(50% 0.038 198.0)",
+          "oklch(62% 0.038 198.0)",
+          "oklch(74% 0.032 198.0)",
+          "oklch(86% 0.025 198.0)",
+          "oklch(95% 0.013 198.0)"
+        ]
+      },
+      "rail-divider-line": {
+        "role": "neutral",
+        "displayName": "Rail Divider Line",
+        "canonical": "#1A5152",
+        "tonalRamp": [
+          "oklch(15% 0.02 196.8)",
+          "oklch(26% 0.042 196.8)",
+          "oklch(38% 0.049 196.8)",
+          "oklch(50% 0.056 196.8)",
+          "oklch(62% 0.056 196.8)",
+          "oklch(74% 0.049 196.8)",
+          "oklch(86% 0.038 196.8)",
+          "oklch(95% 0.02 196.8)"
+        ]
+      },
+      "rail-active-border": {
+        "role": "neutral",
+        "displayName": "Rail Active Border",
+        "canonical": "#2B7678",
+        "tonalRamp": [
+          "oklch(15% 0.025 197.6)",
+          "oklch(26% 0.054 197.6)",
+          "oklch(38% 0.063 197.6)",
+          "oklch(50% 0.073 197.6)",
+          "oklch(62% 0.073 197.6)",
+          "oklch(74% 0.062 197.6)",
+          "oklch(86% 0.049 197.6)",
+          "oklch(95% 0.025 197.6)"
+        ]
+      },
+      "brand-mark-border": {
+        "role": "neutral",
+        "displayName": "Brand Mark Border",
+        "canonical": "#286B6D",
+        "tonalRamp": [
+          "oklch(15% 0.023 197.9)",
+          "oklch(26% 0.049 197.9)",
+          "oklch(38% 0.058 197.9)",
+          "oklch(50% 0.067 197.9)",
+          "oklch(62% 0.067 197.9)",
+          "oklch(74% 0.057 197.9)",
+          "oklch(86% 0.045 197.9)",
+          "oklch(95% 0.023 197.9)"
+        ]
+      },
+      "rail-control-border": {
+        "role": "neutral",
+        "displayName": "Rail Control Border",
+        "canonical": "#246567",
+        "tonalRamp": [
+          "oklch(15% 0.023 198.0)",
+          "oklch(26% 0.048 198.0)",
+          "oklch(38% 0.056 198.0)",
+          "oklch(50% 0.065 198.0)",
+          "oklch(62% 0.065 198.0)",
+          "oklch(74% 0.056 198.0)",
+          "oklch(86% 0.043 198.0)",
+          "oklch(95% 0.023 198.0)"
+        ]
+      },
+      "rail-ice-ink": {
+        "role": "neutral",
+        "displayName": "Rail Ice Ink",
+        "canonical": "#D4E6E4",
+        "tonalRamp": [
+          "oklch(15% 0.007 188.8)",
+          "oklch(26% 0.014 188.8)",
+          "oklch(38% 0.017 188.8)",
+          "oklch(50% 0.019 188.8)",
+          "oklch(62% 0.019 188.8)",
+          "oklch(74% 0.017 188.8)",
+          "oklch(86% 0.013 188.8)",
+          "oklch(95% 0.007 188.8)"
+        ]
+      },
+      "rail-group-ink": {
+        "role": "neutral",
+        "displayName": "Rail Group Ink",
+        "canonical": "#90B7B4",
+        "tonalRamp": [
+          "oklch(15% 0.015 190.5)",
+          "oklch(26% 0.031 190.5)",
+          "oklch(38% 0.037 190.5)",
+          "oklch(50% 0.042 190.5)",
+          "oklch(62% 0.042 190.5)",
+          "oklch(74% 0.036 190.5)",
+          "oklch(86% 0.028 190.5)",
+          "oklch(95% 0.015 190.5)"
+        ]
+      },
+      "rail-sub-ink": {
+        "role": "neutral",
+        "displayName": "Rail Subtext Ink",
+        "canonical": "#9CC1BE",
+        "tonalRamp": [
+          "oklch(15% 0.014 190.3)",
+          "oklch(26% 0.029 190.3)",
+          "oklch(38% 0.035 190.3)",
+          "oklch(50% 0.04 190.3)",
+          "oklch(62% 0.04 190.3)",
+          "oklch(74% 0.034 190.3)",
+          "oklch(86% 0.027 190.3)",
+          "oklch(95% 0.014 190.3)"
+        ]
+      },
+      "rail-badge-ink": {
+        "role": "neutral",
+        "displayName": "Rail Badge Ink",
+        "canonical": "#A8D5D2",
+        "tonalRamp": [
+          "oklch(15% 0.017 191.2)",
+          "oklch(26% 0.035 191.2)",
+          "oklch(38% 0.041 191.2)",
+          "oklch(50% 0.047 191.2)",
+          "oklch(62% 0.047 191.2)",
+          "oklch(74% 0.041 191.2)",
+          "oklch(86% 0.032 191.2)",
+          "oklch(95% 0.017 191.2)"
+        ]
+      },
+      "rail-count-active-bg": {
+        "role": "neutral",
+        "displayName": "Rail Count Active Background",
+        "canonical": "rgba(10, 45, 46, 0.72)",
+        "tonalRamp": [
+          "oklch(15% 0.014 197.8)",
+          "oklch(26% 0.029 197.8)",
+          "oklch(38% 0.034 197.8)",
+          "oklch(50% 0.039 197.8)",
+          "oklch(62% 0.039 197.8)",
+          "oklch(74% 0.034 197.8)",
+          "oklch(86% 0.026 197.8)",
+          "oklch(95% 0.014 197.8)"
+        ]
+      },
+      "rail-scrim": {
+        "role": "neutral",
+        "displayName": "Rail & Dialog Backdrop Scrim",
+        "canonical": "rgba(15, 61, 62, 0.45)",
+        "tonalRamp": [
+          "oklch(15% 0.017 197.2)",
+          "oklch(26% 0.036 197.2)",
+          "oklch(38% 0.042 197.2)",
+          "oklch(50% 0.048 197.2)",
+          "oklch(62% 0.048 197.2)",
+          "oklch(74% 0.042 197.2)",
+          "oklch(86% 0.032 197.2)",
+          "oklch(95% 0.017 197.2)"
+        ]
+      },
+      "dialog-shadow-tint": {
+        "role": "neutral",
+        "displayName": "Dialog Shadow Tint",
+        "canonical": "rgba(15, 61, 62, 0.16)",
+        "tonalRamp": [
+          "oklch(15% 0.017 197.2)",
+          "oklch(26% 0.036 197.2)",
+          "oklch(38% 0.042 197.2)",
+          "oklch(50% 0.048 197.2)",
+          "oklch(62% 0.048 197.2)",
+          "oklch(74% 0.042 197.2)",
+          "oklch(86% 0.032 197.2)",
+          "oklch(95% 0.017 197.2)"
+        ]
+      },
+      "mobile-rail-shadow": {
+        "role": "neutral",
+        "displayName": "Mobile Rail Shadow",
+        "canonical": "rgba(0, 0, 0, 0.25)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(86% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "root": {
+        "displayName": "Document Root (Public Sans)",
+        "purpose": "Root 16px html anchor governing rem scaling across all components."
+      },
+      "headline": {
+        "displayName": "Page Headline (Public Sans)",
+        "purpose": "Direct page-header <h1> title (.page-title)."
+      },
+      "display-metric": {
+        "displayName": "Calibration Metric Readout (JetBrains Mono)",
+        "purpose": "Top-3 gauge preference percentages (.gauge-score) and data count readouts."
+      },
+      "title": {
+        "displayName": "Panel & Brand Title (Public Sans)",
+        "purpose": "Section panel headings (.panel-title), rail brand title, empty state titles, and dialog titles."
+      },
+      "subhead": {
+        "displayName": "Card Subhead (Public Sans)",
+        "purpose": "Contender names in .gauge-card, criterion evaluation headers, and summary sub-headers."
+      },
+      "body": {
+        "displayName": "Analytical Body (Public Sans)",
+        "purpose": "Page subtitles (68ch max), sidebar links, primary buttons, form inputs, alerts, and table cells."
+      },
+      "body-compact": {
+        "displayName": "Compact Prose & Stepper (Public Sans)",
+        "purpose": "Panel descriptions (72ch max), stepper items, criterion tile titles, and guide cards."
+      },
+      "control-sm": {
+        "displayName": "Compact Controls & Formulas (Public Sans / Mono)",
+        "purpose": "Small buttons, small inputs, study select, field labels, criterion weights, and formula boxes."
+      },
+      "code-inline": {
+        "displayName": "Inline Code Chip (JetBrains Mono)",
+        "purpose": "Inline natural codes (C1..Cn, A1..An) and mathematical symbol chips."
+      },
+      "table-mobile": {
+        "displayName": "Mobile Table Cells (Public Sans)",
+        "purpose": "Compact table headers and cells below the 960px breakpoint."
+      },
+      "label": {
+        "displayName": "Badges & Table Headers (Public Sans / Mono)",
+        "purpose": "Uppercase table headers, semantic badges, rail count pills, step numbers, and field hints."
+      },
+      "micro": {
+        "displayName": "Micro Group & Gauge Scale (Public Sans / Mono)",
+        "purpose": "Uppercase sidebar group headers, study-switcher label, and 0.00–1.00 gauge scale captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "input-focus-halo",
+        "value": "0 0 0 3px rgba(15, 92, 94, 0.14)",
+        "purpose": "Clinical Teal outer focus glow paired with border shift on form fields."
+      },
+      {
+        "name": "confirm-dialog-overlay",
+        "value": "0 12px 32px rgba(15, 61, 62, 0.16)",
+        "purpose": "Floating elevation reserved strictly for native destructive confirmation dialogs."
+      },
+      {
+        "name": "mobile-rail-drawer",
+        "value": "0 12px 32px rgba(0, 0, 0, 0.25)",
+        "purpose": "Off-canvas navigation rail shadow below the 960px mobile breakpoint."
+      }
+    ],
+    "motion": [
+      {
+        "name": "duration-control",
+        "value": "150ms ease",
+        "purpose": "Background, border, and color shifts on buttons, rail links, criterion tiles, and form inputs."
+      },
+      {
+        "name": "duration-drawer",
+        "value": "200ms ease",
+        "purpose": "Off-canvas navigation rail slide-in and dismissal below 960px."
+      },
+      {
+        "name": "ease-expo-meter",
+        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Smooth calibration width transition on TOPSIS .gauge-fill bars."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-grid",
+        "value": "1120px"
+      },
+      {
+        "name": "mobile-rail",
+        "value": "960px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Clinical Teal primary CTA for adding alternatives, saving criteria, and exporting data.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-primary\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"/></svg><span>Tambah Alternatif</span></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4375rem; padding: 0.55rem 1rem; border-radius: var(--radius-sm, 6px); font-family: var(--font-sans, \"Public Sans\", sans-serif); font-size: 0.875rem; font-weight: 600; border: 1px solid transparent; cursor: pointer; line-height: 1.25; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-primary { background: var(--teal, #0F5C5E); color: #FFFFFF; } .ds-btn-primary:hover { background: var(--teal-hover, #0B4749); } .ds-btn:focus-visible { outline: 2px solid var(--teal, #0F5C5E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Flat pure-white hairline-bordered button for row inspection, CSV downloads, and secondary navigation.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-secondary\">Matriks 7 Langkah</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4375rem; padding: 0.55rem 1rem; border-radius: var(--radius-sm, 6px); font-family: var(--font-sans, \"Public Sans\", sans-serif); font-size: 0.875rem; font-weight: 600; border: 1px solid transparent; cursor: pointer; line-height: 1.25; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-secondary { background: #FFFFFF; color: var(--text-ink, #1A2228); border-color: var(--border-strong, #CEC7B8); } .ds-btn-secondary:hover { background: var(--bg-plate-subtle, #F5F2EA); } .ds-btn:focus-visible { outline: 2px solid var(--teal, #0F5C5E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Calibration Emerald Button",
+      "kind": "button",
+      "refersTo": "button-emerald",
+      "description": "Emerald action button reserved for weight normalization to 100% and JSON backup import.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-emerald\">Normalisasi Bobot Otomatis ke 100%</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4375rem; padding: 0.55rem 1rem; border-radius: var(--radius-sm, 6px); font-family: var(--font-sans, \"Public Sans\", sans-serif); font-size: 0.875rem; font-weight: 600; border: 1px solid transparent; cursor: pointer; line-height: 1.25; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-emerald { background: var(--emerald, #157347); color: #FFFFFF; } .ds-btn-emerald:hover { background: var(--emerald-ink, #0F5735); } .ds-btn:focus-visible { outline: 2px solid var(--teal, #0F5C5E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Outline Button",
+      "kind": "button",
+      "refersTo": "button-danger-outline",
+      "description": "Restrained crimson outline trigger paired with native confirmation dialogs for destructive deletions.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-danger-outline\">Hapus Kriteria</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4375rem; padding: 0.55rem 1rem; border-radius: var(--radius-sm, 6px); font-family: var(--font-sans, \"Public Sans\", sans-serif); font-size: 0.875rem; font-weight: 600; border: 1px solid transparent; cursor: pointer; line-height: 1.25; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-btn-danger-outline { background: #FFFFFF; color: var(--danger, #B91C1C); border-color: var(--danger-border, #FECACA); } .ds-btn-danger-outline:hover { background: var(--danger-tint, #FEF2F2); } .ds-btn:focus-visible { outline: 2px solid var(--teal, #0F5C5E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Semantic Calibration & Attribute Badges",
+      "kind": "chip",
+      "refersTo": "badge-valid",
+      "description": "Full-bordered semantic pills encoding ΣWj calibration validity (Emerald), Benefit (Teal), and Cost (Copper).",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-badge ds-badge-valid ds-badge-mono\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"20 6 9 17 4 12\"/></svg>ΣWj = 1.00 (100% VALID)</span><span class=\"ds-badge ds-badge-benefit ds-badge-mono\">C2 · BENEFIT</span><span class=\"ds-badge ds-badge-cost ds-badge-mono\">C1 · COST</span></div>",
+      "css": ".ds-badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; } .ds-badge { display: inline-flex; align-items: center; gap: 0.3125rem; padding: 0.1875rem 0.5rem; border-radius: 5px; font-family: var(--font-sans, \"Public Sans\", sans-serif); font-size: 0.75rem; font-weight: 600; border: 1px solid transparent; line-height: 1.25; white-space: nowrap; } .ds-badge-mono { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-variant-numeric: tabular-nums; } .ds-badge-valid { background: var(--emerald-tint, #EAF6EF); color: var(--emerald-ink, #0F5735); border-color: var(--emerald-border, #B2DEC6); } .ds-badge-benefit { background: var(--teal-tint, #EAF4F3); color: var(--teal, #0F5C5E); border-color: var(--teal-border, #B7D8D5); } .ds-badge-cost { background: var(--copper-tint, #FDF3E7); color: var(--copper-ink, #8E410B); border-color: var(--copper-border, #EEC9A4); }"
+    },
+    {
+      "name": "Form Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Tabular numeric or text input with warm border hover shift, Clinical Teal focus halo, and themed checkbox accent.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"dsCritWeight\">Bobot Desimal (0.01 – 1.00)</label><input id=\"dsCritWeight\" type=\"number\" step=\"0.01\" value=\"0.25\" class=\"ds-input ds-mono-num\"><span class=\"ds-field-hint\">Misal 0.25 berarti 25% dari total bobot ΣWj.</span><label class=\"ds-check\"><input type=\"checkbox\" checked><span>Gunakan konversi otomatis skala 1–5</span></label></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 0.375rem; font-family: var(--font-sans, \"Public Sans\", sans-serif); } .ds-field-label { font-size: 0.8125rem; font-weight: 600; color: var(--text-ink, #1A2228); } .ds-input { width: 100%; padding: 0.55rem 0.75rem; border: 1px solid var(--border-strong, #CEC7B8); border-radius: var(--radius-sm, 6px); background: #FFFFFF; color: var(--text-ink, #1A2228); font-size: 0.875rem; caret-color: var(--teal, #0F5C5E); transition: border-color 150ms ease, box-shadow 150ms ease; } .ds-mono-num { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-variant-numeric: tabular-nums; } .ds-input:hover { border-color: #9D9586; } .ds-input:focus { border-color: var(--teal, #0F5C5E); box-shadow: 0 0 0 3px rgba(15, 92, 94, 0.14); outline: none; } .ds-field-hint { font-size: 0.75rem; color: var(--text-muted, #5C6B70); } .ds-check { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.8125rem; color: var(--text-body, #3E4C50); margin-top: 0.25rem; } .ds-check input[type=\"checkbox\"] { accent-color: var(--teal, #0F5C5E); }"
+    },
+    {
+      "name": "Grouped Clinical Teal Navigation Rail",
+      "kind": "nav",
+      "refersTo": "nav-rail",
+      "description": "Deep clinical teal sidebar organizing routes under uppercase category titles with inline SVGs and count badges.",
+      "html": "<nav class=\"ds-rail-box\" aria-label=\"Menu Terkelompok\"><div class=\"ds-rail-group\"><div class=\"ds-rail-group-title\">Analisis &amp; Simulasi</div><div class=\"ds-rail-nav\"><a href=\"#\" class=\"ds-rail-link ds-is-active\"><span class=\"ds-rail-link-inner\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2\"/><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"m9 14 2 2 4-4\"/></svg><span>Ringkasan &amp; Ranking</span></span><span class=\"ds-rail-count\">TOPSIS</span></a><a href=\"#\" class=\"ds-rail-link\"><span class=\"ds-rail-link-inner\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><line x1=\"8\" y1=\"6\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"10\" x2=\"10\" y2=\"10\"/><line x1=\"14\" y1=\"10\" x2=\"16\" y2=\"10\"/><line x1=\"8\" y1=\"14\" x2=\"10\" y2=\"14\"/><line x1=\"14\" y1=\"14\" x2=\"16\" y2=\"14\"/><line x1=\"8\" y1=\"18\" x2=\"16\" y2=\"18\"/></svg><span>Matriks 7 Langkah</span></span><span class=\"ds-rail-count\">7</span></a></div></div><div class=\"ds-rail-group\"><div class=\"ds-rail-group-title\">Kelola Data Master</div><div class=\"ds-rail-nav\"><a href=\"#\" class=\"ds-rail-link\"><span class=\"ds-rail-link-inner\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"4\" y1=\"21\" x2=\"4\" y2=\"14\"/><line x1=\"4\" y1=\"10\" x2=\"4\" y2=\"3\"/><line x1=\"12\" y1=\"21\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"3\"/><line x1=\"20\" y1=\"21\" x2=\"20\" y2=\"16\"/><line x1=\"20\" y1=\"12\" x2=\"20\" y2=\"3\"/><line x1=\"2\" y1=\"14\" x2=\"6\" y2=\"14\"/><line x1=\"10\" y1=\"8\" x2=\"14\" y2=\"8\"/><line x1=\"18\" y1=\"16\" x2=\"22\" y2=\"16\"/></svg><span>Kriteria &amp; Bobot</span></span><span class=\"ds-rail-count\">6</span></a></div></div></nav>",
+      "css": ".ds-rail-box { width: 268px; background: var(--bg-rail, #0F3D3E); padding: 1.25rem 1rem; border-radius: var(--radius-md, 8px); border: 1px solid var(--border-rail, #0B2C2D); display: flex; flex-direction: column; gap: 1.375rem; font-family: var(--font-sans, \"Public Sans\", sans-serif); } .ds-rail-group-title { font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-rail-group, #90B7B4); padding: 0 0.625rem; margin-bottom: 0.4375rem; } .ds-rail-nav { display: flex; flex-direction: column; gap: 0.25rem; } .ds-rail-link { display: flex; align-items: center; justify-content: space-between; gap: 0.625rem; padding: 0.5rem 0.625rem; border-radius: var(--radius-sm, 6px); color: var(--text-rail, #D4E6E4); text-decoration: none; font-size: 0.875rem; font-weight: 500; border: 1px solid transparent; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease; } .ds-rail-link-inner { display: inline-flex; align-items: center; gap: 0.625rem; min-width: 0; } .ds-rail-link:hover { background: var(--bg-rail-hover, #144B4C); color: #FFFFFF; } .ds-rail-link.ds-is-active { background: var(--bg-rail-active, #16595A); border-color: var(--border-rail-active, #2B7678); color: #FFFFFF; font-weight: 600; } .ds-rail-link:focus-visible { outline: 2px solid var(--text-rail-badge, #A8D5D2); outline-offset: 2px; } .ds-rail-count { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 0.75rem; padding: 0.125rem 0.4375rem; border-radius: 5px; background: var(--bg-rail-deep, #0A2D2E); color: var(--text-rail-badge, #A8D5D2); flex-shrink: 0; } .ds-rail-link.ds-is-active .ds-rail-count { background: rgba(10, 45, 46, 0.72); color: #FFFFFF; }"
+    },
+    {
+      "name": "Three-Step Workflow Stepper Bar",
+      "kind": "custom",
+      "refersTo": "stepper-bar",
+      "description": "Flat hairline workflow ribbon guiding analysts from Criteria & Weights through Alternatives to 7-Step Matrices.",
+      "html": "<nav class=\"ds-stepper-bar\" aria-label=\"Tahapan Evaluasi TOPSIS\"><a href=\"#\" class=\"ds-stepper-item\"><span class=\"ds-step-num\">1</span><span>Atur Kriteria &amp; Bobot (6)</span></a><span class=\"ds-step-arrow\" aria-hidden=\"true\">→</span><a href=\"#\" class=\"ds-stepper-item\"><span class=\"ds-step-num\">2</span><span>Isi Nilai Alternatif (6)</span></a><span class=\"ds-step-arrow\" aria-hidden=\"true\">→</span><a href=\"#\" class=\"ds-stepper-item\"><span class=\"ds-step-num\">3</span><span>Matriks 7 Langkah &amp; Ranking Akhir</span></a></nav>",
+      "css": ".ds-stepper-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 0.625rem 1rem; background: var(--bg-plate, #FFFFFF); border: 1px solid var(--border-plate, #E4E0D5); border-radius: var(--radius-md, 8px); padding: 0.75rem 1.125rem; font-family: var(--font-sans, \"Public Sans\", sans-serif); } .ds-stepper-item { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--text-ink, #1A2228); font-size: 0.84375rem; font-weight: 600; transition: color 150ms ease; } .ds-stepper-item:hover { color: var(--teal, #0F5C5E); } .ds-stepper-item:focus-visible { outline: 2px solid var(--teal, #0F5C5E); outline-offset: 2px; border-radius: 4px; } .ds-step-num { width: 22px; height: 22px; border-radius: 50%; background: var(--teal, #0F5C5E); color: #FFFFFF; font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; } .ds-step-arrow { color: #9CA3AF; font-size: 0.875rem; }"
+    },
+    {
+      "name": "TOPSIS Calibration Gauge Card",
+      "kind": "card",
+      "refersTo": "gauge-card-winner",
+      "description": "Signature Top-3 preference calibration cards contrasting emerald Rank #1 optimality with subtle cream contender tracks.",
+      "html": "<div class=\"ds-gauge-grid\"><article class=\"ds-gauge-card ds-is-winner\"><div class=\"ds-gauge-top\"><div><div class=\"ds-gauge-badges\"><span class=\"ds-b ds-b-neutral\">A2</span><span class=\"ds-b ds-b-valid\">Peringkat #1 · Terbaik</span></div><div class=\"ds-gauge-name\">Vultr High Frequency SG</div></div><div class=\"ds-gauge-score\">62.36%</div></div><div class=\"ds-gauge-track\"><div class=\"ds-gauge-fill\" style=\"width: 62.36%;\"></div></div><div class=\"ds-gauge-scale\"><span>0.00</span><span>Vi = 0.6236</span><span>1.00</span></div><div class=\"ds-gauge-dist\"><span>Di-: 0.0729</span><span>Di+: 0.0440</span></div></article><article class=\"ds-gauge-card\"><div class=\"ds-gauge-top\"><div><div class=\"ds-gauge-badges\"><span class=\"ds-b ds-b-neutral\">A1</span><span class=\"ds-b ds-b-neutral\">Peringkat #2</span></div><div class=\"ds-gauge-name\">DigitalOcean Droplet SG</div></div><div class=\"ds-gauge-score\">58.12%</div></div><div class=\"ds-gauge-track\"><div class=\"ds-gauge-fill\" style=\"width: 58.12%;\"></div></div><div class=\"ds-gauge-scale\"><span>0.00</span><span>Vi = 0.5812</span><span>1.00</span></div><div class=\"ds-gauge-dist\"><span>Di-: 0.0680</span><span>Di+: 0.0490</span></div></article></div>",
+      "css": ".ds-gauge-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.875rem; font-family: var(--font-sans, \"Public Sans\", sans-serif); } .ds-gauge-card { background: var(--bg-plate-subtle, #F5F2EA); border: 1px solid var(--border-plate, #E4E0D5); border-radius: var(--radius-sm, 6px); padding: 0.9375rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; color: var(--text-ink, #1A2228); } .ds-gauge-card.ds-is-winner { background: var(--emerald-tint, #EAF6EF); border-color: var(--emerald-border, #B2DEC6); } .ds-gauge-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; } .ds-gauge-badges { display: flex; align-items: center; gap: 0.375rem; flex-wrap: wrap; } .ds-b { display: inline-flex; padding: 0.1875rem 0.5rem; border-radius: 5px; font-size: 0.75rem; font-weight: 600; border: 1px solid transparent; line-height: 1.25; font-family: var(--font-mono, \"JetBrains Mono\", monospace); } .ds-b-neutral { background: var(--bg-plate-subtle, #F5F2EA); color: var(--text-body, #3E4C50); border-color: var(--border-plate, #E4E0D5); } .ds-b-valid { background: var(--emerald-tint, #EAF6EF); color: var(--emerald-ink, #0F5735); border-color: var(--emerald-border, #B2DEC6); font-family: var(--font-sans, \"Public Sans\", sans-serif); } .ds-gauge-name { font-weight: 700; font-size: 0.9375rem; margin-top: 0.4375rem; } .ds-gauge-score { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 1.25rem; font-weight: 700; color: var(--text-ink, #1A2228); } .ds-gauge-card.ds-is-winner .ds-gauge-score { color: var(--emerald-ink, #0F5735); } .ds-gauge-track { height: 9px; background: #E5E0D4; border-radius: 99px; overflow: hidden; } .ds-gauge-fill { height: 100%; background: var(--teal, #0F5C5E); border-radius: 99px; transition: width 240ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-gauge-card.ds-is-winner .ds-gauge-fill { background: var(--emerald, #157347); } .ds-gauge-scale { display: flex; justify-content: space-between; font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.6875rem; color: var(--text-muted, #5C6B70); } .ds-gauge-dist { display: flex; justify-content: space-between; font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 0.75rem; color: var(--text-muted, #5C6B70); }"
+    },
+    {
+      "name": "Criterion Specification Tile",
+      "kind": "card",
+      "refersTo": "criterion-tile-benefit",
+      "description": "Flat four-sided bordered criterion tiles separating Cost (Copper) and Benefit (Clinical Teal) weights.",
+      "html": "<div class=\"ds-crit-grid\"><a href=\"#\" class=\"ds-crit-tile ds-is-cost\"><div class=\"ds-crit-top\"><span class=\"ds-crit-badge ds-cost\">C1 · COST</span><span class=\"ds-crit-weight\">25%</span></div><div class=\"ds-crit-name\">Biaya Sewa Bulanan</div></a><a href=\"#\" class=\"ds-crit-tile\"><div class=\"ds-crit-top\"><span class=\"ds-crit-badge ds-benefit\">C2 · BENEFIT</span><span class=\"ds-crit-weight\">20%</span></div><div class=\"ds-crit-name\">Kapasitas RAM &amp; vCPU</div></a><a href=\"#\" class=\"ds-crit-tile\"><div class=\"ds-crit-top\"><span class=\"ds-crit-badge ds-benefit\">C3 · BENEFIT</span><span class=\"ds-crit-weight\">20%</span></div><div class=\"ds-crit-name\">Jaminan SLA Uptime</div></a></div>",
+      "css": ".ds-crit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; font-family: var(--font-sans, \"Public Sans\", sans-serif); } .ds-crit-tile { display: flex; flex-direction: column; justify-content: space-between; gap: 0.4375rem; padding: 0.75rem 0.875rem; border-radius: var(--radius-sm, 6px); border: 1px solid var(--teal-border, #B7D8D5); background: var(--teal-tint, #EAF4F3); text-decoration: none; color: inherit; transition: border-color 150ms ease, background-color 150ms ease; } .ds-crit-tile.ds-is-cost { border-color: var(--copper-border, #EEC9A4); background: var(--copper-tint, #FDF3E7); } .ds-crit-tile:hover { border-color: var(--teal, #0F5C5E); } .ds-crit-tile.ds-is-cost:hover { border-color: var(--copper, #B85D19); } .ds-crit-tile:focus-visible { outline: 2px solid var(--teal, #0F5C5E); outline-offset: 2px; } .ds-crit-top { display: flex; align-items: center; justify-content: space-between; gap: 0.375rem; } .ds-crit-badge { display: inline-flex; padding: 0.1875rem 0.5rem; border-radius: 5px; font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 0.75rem; font-weight: 600; border: 1px solid transparent; line-height: 1.25; white-space: nowrap; } .ds-crit-badge.ds-benefit { background: var(--teal-tint, #EAF4F3); color: var(--teal, #0F5C5E); border-color: var(--teal-border, #B7D8D5); } .ds-crit-badge.ds-cost { background: var(--copper-tint, #FDF3E7); color: var(--copper-ink, #8E410B); border-color: var(--copper-border, #EEC9A4); } .ds-crit-weight { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-variant-numeric: tabular-nums; font-size: 0.8125rem; font-weight: 700; color: var(--text-ink, #1A2228); } .ds-crit-name { font-size: 0.84375rem; font-weight: 600; color: var(--text-ink, #1A2228); line-height: 1.3; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Clinical Ledger",
+    "overview": "This workspace frames multi-criteria TOPSIS decision support as an unhurried, clinical-grade analytical ledger anchored on a warm cream paper canvas (`#FAF8F3`) and a deep clinical teal sidebar (`#0F3D3E`). Rather than scattering controls behind a generic SaaS topbar or four-card KPI row, a sticky `268px` grouped rail organizes every route into three intuitive sections—*Analisis & Simulasi*, *Kelola Data Master*, and *Referensi & Cadangan*—opening directly onto a hairline-ruled page header, a three-stage workflow stepper, and Top-3 calibration gauge cards.\n\nFlat pure-white panels (`#FFFFFF`) bounded by crisp `1px` warm borders (`#E4E0D5`) rely on tonal contrast and zero resting drop shadows while pairing `Public Sans` prose with tabular `JetBrains Mono` precision. Semantic color carries strict analytical meaning: Clinical Teal (`#0F5C5E`) drives primary actions and `Benefit` criteria, Warm Copper (`#B85D19` / `#8E410B`) marks `Cost` criteria and weight alerts, Calibration Emerald (`#157347` / `#0F5735`) confirms `ΣWj = 100%` validity and Rank #1 optimality, and Crimson Danger (`#B91C1C`) stays reserved for destructive deletion actions.",
+    "keyCharacteristics": [
+      "Grouped deep clinical teal left rail (`268px`, `#0F3D3E`) paired with a warm cream analytical canvas (`#FAF8F3`) and no separate desktop topbar.",
+      "Flat, shadowless pure-white panels (`#FFFFFF`) separated strictly by `1px` warm hairline borders (`#E4E0D5`) and `#F5F2EA` subtle layers.",
+      "Strict semantic axis: Clinical Teal (`Benefit` / primary CTA), Warm Copper (`Cost` / warning), Calibration Emerald (valid / Rank #1), and Crimson Danger (destructive).",
+      "Self-hosted `Public Sans` interface copy paired with tabular `JetBrains Mono` alignment across catalog codes (`C1..Cn`, `A1..An`), calibration gauges, and 7-step matrices.",
+      "Guided three-step workflow stepper bar, Top-3 calibration gauge cards (`0.00 – 1.00`), and progressive inline disclosure via `.drawer-panel` and `.detail-row`."
+    ],
+    "rules": [
+      {
+        "name": "The Benefit-vs-Cost Axis Rule",
+        "body": "Clinical Teal exclusively signals Benefit criteria (higher is better) and primary workspace actions, while Warm Copper exclusively signals Cost criteria (lower is better), ideal-negative vectors (A-), and weight-balance warnings—never swap or blend the two hues on criteria.",
+        "section": "colors"
+      },
+      {
+        "name": "The Calibration Signal Rule",
+        "body": "Calibration Emerald is reserved exclusively for confirmed mathematical validity (ΣWj = 100%), Rank #1 optimal gauge cards and table rows, positive ideal vectors (A+), and weight-normalization or JSON-import confirmation actions.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Ink Pairing Rule",
+        "body": "Text inside tinted status badges, alerts, and criterion tiles always pairs with the darkened ink of that exact hue (#0F5C5E on #EAF4F3, #8E410B on #FDF3E7, #0F5735 on #EAF6EF, #B91C1C on #FEF2F2)—never neutral gray.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Precision Rule",
+        "body": "Every numerical cell in 7-step TOPSIS matrices, weight inputs, catalog codes (C1..Cn, A1..An), gauge percentages, and preference scores uses JetBrains Mono with font-variant-numeric: tabular-nums so decimal points align down every column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Measure & Heading Rule",
+        "body": "Narrative prose caps at 68ch in page subtitles, 72ch in standalone panel descriptions, and 54ch in empty states, and headings always lead directly without kickers or eyebrow labels above them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Progressive Disclosure Rule",
+        "body": "Secondary CRUD drawers (new study or criterion creation) and per-alternative mathematical breakdowns (X, R, Y, Di+, Di-) expand inline via .drawer-panel and .detail-row toggles rather than stacking modal dialogs.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Hairline Panel Rule",
+        "body": "Analytical panels, stepper bars, gauge cards, and criterion tiles remain completely flat with zero box-shadow at rest; hierarchy comes strictly from 1px warm borders (#E4E0D5) and surface contrast, reserving shadows solely for focus rings, modal dialogs, and mobile off-canvas drawers.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Full-Perimeter Tile Rule",
+        "body": "Every rounded surface—especially Cost and Benefit criterion tiles and calibration gauge cards—carries a complete four-sided 1px border; one-sided accent stripes on rounded boxes are banned.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep analytical panels, stepper bars, gauge cards, and criterion tiles flat with `1px` warm borders (`#E4E0D5` on `#FFFFFF` / `#FAF8F3`) and zero resting shadows.",
+      "Do organize sidebar navigation inside the three grouped `.rail-groups` categories (`Analisis & Simulasi`, `Kelola Data Master`, `Referensi & Cadangan`) on the `#0F3D3E` rail without adding a desktop topbar.",
+      "Do reserve Clinical Teal (`#0F5C5E` / `#EAF4F3`) for primary actions and `Benefit` attributes, Warm Copper (`#B85D19` / `#FDF3E7`) for `Cost` attributes and weight warnings, and Calibration Emerald (`#157347` / `#EAF6EF`) for `ΣWj = 100%` validation and Rank #1 winners.",
+      "Do format every numerical matrix cell, weight (`Wj`), Euclidean distance (`Di+`/`Di-`), preference score (`Vi`), and catalog code (`C1..Cn`, `A1..An`) with `JetBrains Mono` and `tabular-nums`.",
+      "Do render every navigation, action, and status icon as uniform inline SVGs (`stroke=\"currentColor\"`, `1.75–2.2` stroke width)."
+    ],
+    "donts": [
+      "Don't introduce cool blue-gray canvases, charcoal-gray sidebars, resting `box-shadow` elevations on panels, or a separate sticky desktop topbar.",
+      "Don't place kickers or eyebrows above headings—let `.page-title` and `.panel-title` lead directly, followed by concise descriptions (`<= 68ch` subtitles, `<= 72ch` standalone panel descriptions).",
+      "Don't draw one-sided left or top accent stripes on rounded tiles or cards, and don't swap `Cost` (copper) and `Benefit` (teal) semantic colors.",
+      "Don't use emoji or Unicode glyphs as UI icons, or surface database engine names in the sidebar footer or user-facing prose.",
+      "Don't stack modal dialogs for create/edit/inspection tasks—use inline `.drawer-panel` and `.detail-row` expansions, reserving native `<dialog>` exclusively for delete confirmations."
+    ]
+  }
+}
