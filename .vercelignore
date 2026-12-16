@@ -1,0 +1,11 @@
+/node_modules
+/vendor
+.env
+.env.local
+.env.vercel
+.env.*.local
+.git
+.impeccable
+.phpunit.cache
+/bootstrap/cache/*.php
+/storage/logs/*.log

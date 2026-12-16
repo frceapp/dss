@@ -23,3 +23,7 @@ yarn-error.log
 /.zed
 /.impeccable/hook.cache.json
 /.impeccable/config.local.json
+
+.vercel
+.env*
+!.env.example
